@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noor Sarhan — Junior AI Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Noor Sarhan — Junior AI Engineer focusing on ML/DL, unsupervised deep clustering, and one-class classification for imbalanced datasets." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand:#9B2233; --accent:#D5B75B; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .chip { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm border border-slate-300/50 dark:border-slate-700; }
+    .glass { @apply bg-white/70 dark:bg-slate-900/60 backdrop-blur shadow-lg; }
+  </style>
+  <script>
+    // Dark mode toggle
+    function toggleTheme(){
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+    (function(){
+      const saved = localStorage.getItem('theme');
+      if(saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)){
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Noor Sarhan",
+    "jobTitle": "Junior AI Engineer",
+    "email": "mailto:sarhan93@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/noor-h-sarhan" 
+    ]
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-200">
+  <header class="sticky top-0 z-50 glass">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="font-extrabold tracking-tight text-xl">Noor<span class="text-[var(--brand)]">·</span>Sarhan</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-[var(--brand)]">About</a>
+        <a href="#skills" class="hover:text-[var(--brand)]">Skills</a>
+        <a href="#projects" class="hover:text-[var(--brand)]">Projects</a>
+        <a href="#resume" class="hover:text-[var(--brand)]">Résumé</a>
+        <a href="#contact" class="hover:text-[var(--brand)]">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button onclick="toggleTheme()" class="px-3 py-1.5 rounded-lg border border-slate-300/60 dark:border-slate-700 text-sm">Theme</button>
+        <a href="#contact" class="hidden sm:inline-block bg-[var(--brand)] text-white px-4 py-2 rounded-xl text-sm font-semibold hover:opacity-90">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="relative overflow-hidden">
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-12">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 border border-slate-300/60 dark:border-slate-700 rounded-full px-3 py-1 text-xs mb-4">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Open to Junior AI Engineer roles
+          </div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Building robust <span class="text-[var(--brand)]">ML/DL</span> systems for real‑world data
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300">
+            Mid‑level learner in AI with hands‑on experience in <strong>unsupervised deep clustering</strong> and <strong>one‑class classification (OCC)</strong> for <strong>imbalanced datasets</strong>. I design, train, and evaluate models with clear metrics and reproducible pipelines.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="px-4 py-2 rounded-xl border border-slate-300/60 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">See Projects</a>
+            <a href="#resume" class="px-4 py-2 rounded-xl bg-[var(--brand)] text-white font-semibold hover:opacity-90">View Résumé</a>
+          </div>
+          <div class="mt-6 flex gap-2 flex-wrap">
+            <span class="chip">Python</span>
+            <span class="chip">TensorFlow/Keras</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">scikit‑learn</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">Matplotlib</span>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="rounded-2xl p-6 glass">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <div class="text-3xl font-extrabold">OCC</div>
+                <p class="text-sm text-slate-600 dark:text-slate-400">KNN • IF • Deep SVDD</p>
+              </div>
+              <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <div class="text-3xl font-extrabold">Clustering</div>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Deep clustering • AE</p>
+              </div>
+              <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <div class="text-3xl font-extrabold">Pipelines</div>
+                <p class="text-sm text-slate-600 dark:text-slate-400">EDA • CV • Tuning</p>
+              </div>
+              <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <div class="text-3xl font-extrabold">Metrics</div>
+                <p class="text-sm text-slate-600 dark:text-slate-400">F1 • AUC • Recall</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <h2 class="text-2xl font-extrabold tracking-tight">About</h2>
+      <p class="mt-4 text-slate-700 dark:text-slate-300 leading-relaxed">
+        I’m a Bahrain‑based educator and practitioner growing into a <strong>Junior AI Engineer</strong> role. My focus is applying
+        <strong>machine learning</strong> and <strong>deep learning</strong> to classification and anomaly detection problems, especially when data is
+        noisy or imbalanced. I care about clean data pipelines, experiment tracking, and communicating results with clarity.
+      </p>
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <h2 class="text-2xl font-extrabold tracking-tight">Core Skills</h2>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">ML/DL</h3>
+          <ul class="mt-3 list-disc list-inside text-sm text-slate-700 dark:text-slate-300">
+            <li>Supervised & unsupervised learning</li>
+            <li>Deep clustering with Autoencoders</li>
+            <li>One‑Class Classification (OCC)</li>
+            <li>Model evaluation: AUC, F1, PR curves</li>
+          </ul>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">Data & Pipeline</h3>
+          <ul class="mt-3 list-disc list-inside text-sm text-slate-700 dark:text-slate-300">
+            <li>Feature engineering & scaling</li>
+            <li>Train/val/test splits & CV</li>
+            <li>Class imbalance handling</li>
+            <li>Experiment tracking & reporting</li>
+          </ul>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">Stack</h3>
+          <ul class="mt-3 list-disc list-inside text-sm text-slate-700 dark:text-slate-300">
+            <li>Python, NumPy, Pandas</li>
+            <li>scikit‑learn, TensorFlow/Keras, PyTorch</li>
+            <li>Matplotlib</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex items-end justify-between">
+        <h2 class="text-2xl font-extrabold tracking-tight">Highlighted Projects</h2>
+        <a href="#contact" class="text-sm text-[var(--brand)]">Want details? Let’s talk →</a>
+      </div>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <article class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-[var(--brand)] transition-colors">
+          <h3 class="font-semibold">Unsupervised Deep Clustering for Imbalanced Data</h3>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Autoencoder + clustering pipeline to discover latent groups and detect anomalies. Evaluated with silhouette score and downstream classification metrics.</p>
+          <ul class="mt-3 flex flex-wrap gap-2 text-xs">
+            <li class="chip">Autoencoder</li>
+            <li class="chip">K‑Means</li>
+            <li class="chip">Silhouette</li>
+          </ul>
+        </article>
+        <article class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-[var(--brand)] transition-colors">
+          <h3 class="font-semibold">One‑Class Classification (OCC) on Imbalanced Datasets</h3>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Compared OCC methods (Isolation Forest, OC‑KNN, Deep SVDD). Built validation strategy with PR‑curve‑based thresholding to balance precision/recall.</p>
+          <ul class="mt-3 flex flex-wrap gap-2 text-xs">
+            <li class="chip">Isolation Forest</li>
+            <li class="chip">OC‑KNN</li>
+            <li class="chip">Deep SVDD</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <h2 class="text-2xl font-extrabold tracking-tight">Résumé Snapshot</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">Profile</h3>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Junior AI Engineer candidate with a strong foundation in ML/DL, focused on clustering and anomaly detection. Comfortable moving from data prep to model deployment‑ready code.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">Expertise</h3>
+          <ul class="mt-2 list-disc list-inside text-sm text-slate-700 dark:text-slate-300">
+            <li>Unsupervised learning & deep clustering</li>
+            <li>One‑Class Classification for imbalanced data</li>
+            <li>Model evaluation: F1, AUC, Recall</li>
+            <li>Python ML stack & Git</li>
+          </ul>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <h3 class="font-semibold">Education & Teaching</h3>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Background in Computer Science education; experienced in teaching Python, algorithm design, and applied AI concepts.</p>
+        </div>
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <!-- Replace the href below with a real resume link or PDF when ready -->
+        <a href="#" class="px-4 py-2 rounded-xl border border-slate-300/60 dark:border-slate-700">Download PDF Résumé</a>
+        <a href="#contact" class="px-4 py-2 rounded-xl bg-[var(--brand)] text-white font-semibold hover:opacity-90">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="rounded-2xl p-8 glass">
+        <h2 class="text-2xl font-extrabold tracking-tight">Let’s Connect</h2>
+        <p class="mt-2 text-slate-700 dark:text-slate-300">I’m available for junior AI engineer roles and collaborations.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+          <a class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-[var(--brand)]" href="mailto:sarhan93@gmail.com">
+            <div>
+              <div class="text-sm text-slate-500">Email</div>
+              <div class="font-semibold">sarhan93@gmail.com</div>
+            </div>
+            <span class="text-sm">↗</span>
+          </a>
+          <a class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-[var(--brand)]" href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener">
+            <div>
+              <div class="text-sm text-slate-500">LinkedIn</div>
+              <div class="font-semibold">linkedin.com/in/your-linkedin-username</div>
+            </div>
+            <span class="text-sm">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> Noor Sarhan. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#home" class="hover:text-[var(--brand)]">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
